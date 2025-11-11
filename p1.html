@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>我的個人網頁</title>
+  <style>
+    body {
+      font-family: "微軟正黑體", sans-serif;
+      text-align: center;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px;
+    }
+
+    nav {
+      margin: 20px;
+    }
+
+    nav button {
+      margin: 10px;
+      padding: 10px 20px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    nav button:hover {
+      background-color: #45a049;
+    }
+
+    section {
+      display: none;
+      padding: 20px;
+      background-color: white;
+      border-radius: 10px;
+      margin: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      transform: scale(0.5);
+      animation: bounceIn 0.8s forwards;
+    }
+
+    @keyframes bounceIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.5);
+      }
+      60% {
+        opacity: 1;
+        transform: scale(1.1);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    section.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎉 歡迎來到我的個人網頁 🎉</h1>
+  </header>
+
+  <nav>
+    <button onclick="showPage('hobby')">我的喜好</button>
+    <button onclick="showPage('idol')">我喜歡的偶像</button>
+  </nav>
+
+  <!-- 我的喜好頁面 -->
+  <section id="hobby">
+    <h2>💖 我的喜好</h2>
+    <p>我喜歡設計網頁、看電影、聽音樂！特別是有創意的設計，總是讓我感到興奮。</p>
+    <p>喜歡玩轉 HTML、CSS 和 JavaScript，並且享受從零開始創建網站的過程。</p>
+  </section>
+
+  <!-- 我喜歡的偶像頁面 -->
+  <section id="idol">
+    <h2>🌟 我喜歡的偶像</h2>
+    <p>我最喜歡的偶像是 IU（李知恩）。她的音樂才華和獨特的魅力深深吸引著我。</p>
+    <p>無論是她的歌曲還是舞台表現，都讓我無法停止欣賞！</p>
+  </section>
+
+  <script>
+    function showPage(pageId) {
+      // 隱藏所有頁面
+      const sections = document.querySelectorAll("section");
+      sections.forEach(section => section.classList.remove("active"));
+      
+      // 顯示所選的頁面
+      const selectedSection = document.getElementById(pageId);
+      selectedSection.classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
