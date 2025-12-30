@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>寵物用品商店</title>
+<link rel="stylesheet" href="style.css">
+<script src="auth.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo"><h1>寵物用品商店</h1></div>
+
+  <!-- 漢堡按鈕 -->
+  <button class="hamburger" id="hamburgerBtn">☰</button>
+
+  <nav>
+    <ul class="menu" id="desktopMenu">
+      <li><a href="index.html">首頁</a></li>
+      <li class="dropdown">
+        <a href="products.html">商品</a>
+        <ul class="dropdown-menu category-menu">
+          <li class="sub-dropdown">
+            <a href="products.html?animal=all&type=all">所有用品 ▶</a>
+          </li>
+          <li class="sub-dropdown">
+            <a href="products.html?animal=dog&type=all">狗狗用品 ▶</a>
+            <ul class="sub-menu">
+              <li><a href="products.html?animal=dog&type=clothes">衣服</a></li>
+              <li><a href="products.html?animal=dog&type=food">飼料</a></li>
+              <li><a href="products.html?animal=dog&type=toy">玩具</a></li>
+              <li><a href="products.html?animal=dog&type=snack">零食</a></li>
+            </ul>
+          </li>
+          <li class="sub-dropdown">
+            <a href="products.html?animal=cat&type=all">貓咪用品 ▶</a>
+            <ul class="sub-menu">
+              <li><a href="products.html?animal=cat&type=clothes">衣服</a></li>
+              <li><a href="products.html?animal=cat&type=food">飼料</a></li>
+              <li><a href="products.html?animal=cat&type=toy">玩具</a></li>
+              <li><a href="products.html?animal=cat&type=snack">零食</a></li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li><a href="cart.html">購物車</a></li>
+      <li><a href="contact.html">聯繫我們</a></li>
+      <li id="loginItem"><a href="login.html" id="login-btn">登入</a></li>
+      <li class="user-dropdown" id="userMenu" style="display:none;">
+        <span class="user-trigger">
+          <span id="userAvatar"></span>
+          <span id="userName"></span>
+        </span>
+        <ul class="user-dropdown-menu">
+          <li><a href="#" id="logoutBtn">登出</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <!-- 手機選單 -->
+    <ul class="mobile-menu" id="mobileMenu"></ul>
+  </nav>
+</header>
+
+<!-- 跑馬燈 -->
+<div class="promo-marquee">
+  <div class="marquee-content">
+    <span>全館滿1300免運，滿1000折100 &nbsp; • &nbsp;</span>
+    <span>全館滿1300免運，滿1000折100 &nbsp; • &nbsp;</span>
+    <span>全館滿1300免運，滿1000折100 &nbsp; • &nbsp;</span>
+  </div>
+</div>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <img src="img/01.png" alt="寵物用品商店" class="hero-img">
+    <div class="hero-text">
+      <h2>給你的寵物最好的照顧！</h2>
+      <p>發現各種高品質的寵物用品，讓你的毛孩更開心健康。</p>
+      <a href="products.html" class="shop-now-btn">立即購買</a>
+    </div>
+  </section>
+
+  <!-- 品牌優勢 -->
+  <section class="brand-advantages">
+    <h2>💎 我們的品牌優勢</h2>
+    <div class="advantages-list">
+      <div class="advantage-card">
+        <img src="img/05.png" alt="高品質">
+        <h3>高品質商品</h3>
+        <p>嚴選原料，讓寵物健康又安心。</p>
+      </div>
+      <div class="advantage-card">
+        <img src="img/05-1.png" alt="快速配送">
+        <h3>快速配送</h3>
+        <p>24 小時內出貨，快速送達您手中。</p>
+      </div>
+      <div class="advantage-card">
+        <img src="img/05-2.png" alt="優質服務">
+        <h3>優質服務</h3>
+        <p>客服專員貼心服務，隨時為您解答疑問。</p>
+      </div>
+      <div class="advantage-card">
+        <img src="img/05-3.jpg" alt="天然健康">
+        <h3>天然健康</h3>
+        <p>無添加化學成分，讓毛孩吃得安心。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 熱銷商品 -->
+  <section class="featured-products">
+    <h2>🔥 熱銷商品</h2>
+    <div class="product-list">
+      <!-- 產品卡片 -->
+      <div class="product-card" data-animal="dog" data-type="food">
+        <span class="discount-badge">限時 8 折</span>
+        <img src="img/02.jpg" alt="成犬狗糧">
+        <h3>高品質成犬狗糧</h3>
+        <p><span style="text-decoration: line-through; color:#999;">NT$1500</span> <span style="color:red; font-weight:bold; margin-left:6px;">NT$1200</span></p>
+        <p class="countdown" data-endtime="2026-01-09T23:59:59"></p>
+        <a href="product-detail.html?product=dog-food-1" class="btn">查看詳情</a>
+      </div>
+      <!-- 更多產品卡片照原本結構 -->
+    </div>
+  </section>
+
+  <!-- 顧客評論 -->
+  <section class="reviews">
+    <h2>顧客評論</h2>
+    <div class="review-slider">
+      <div class="review-track">
+        <div class="review-card">
+          <p>「這款狗糧真的超好吃，我家狗狗愛不釋口！」</p>
+          <span>⭐ ⭐ ⭐ ⭐ ⭐</span>
+          <p>- 小明 <small>2025/12/01</small></p>
+        </div>
+        <!-- 更多 review-card -->
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 寵物用品商店 | All Rights Reserved</p>
+  <p>設計由賴玟蓁提供</p>
+</footer>
+
+<script src="mobile-menu.js"></script>
+</body>
+</html>

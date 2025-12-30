@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>寵物用品商店</title>
+<link rel="stylesheet" href="style.css">
+<script src="auth.js"></script>
+</head>
+<body>
+<header>
+  <div class="logo"><h1>寵物用品商店</h1></div>
+  <nav>
+  <ul class="menu">
+     <li><a href="index.html">首頁</a></li>
+            <li class="dropdown">
+                <a href="products.html">商品</a>
+                <ul class="dropdown-menu category-menu">
+                    <li class="sub-dropdown">
+                        <a href="products.html?animal=all&type=all" data-animal="all" data-type="all">所有用品 ▶</a>
+                    </li>
+                    <li class="sub-dropdown">
+                        <a href="products.html?animal=dog&type=all" data-animal="dog" data-type="all">狗狗用品 ▶</a>
+                        <ul class="sub-menu">
+                            <li><a href="products.html?animal=dog&type=clothes" data-animal="dog" data-type="clothes">衣服</a></li>
+                            <li><a href="products.html?animal=dog&type=food" data-animal="dog" data-type="food">飼料</a></li>
+                            <li><a href="products.html?animal=dog&type=toy" data-animal="dog" data-type="toy">玩具</a></li>
+                            <li><a href="products.html?animal=dog&type=snack" data-animal="dog" data-type="snack">零食</a></li>
+                        </ul>
+                    </li>
+                    <li class="sub-dropdown">
+                        <a href="products.html?animal=cat&type=all" data-animal="cat" data-type="all">貓咪用品 ▶</a>
+                        <ul class="sub-menu">
+                            <li><a href="products.html?animal=cat&type=clothes" data-animal="cat" data-type="clothes">衣服</a></li>
+                            <li><a href="products.html?animal=cat&type=food" data-animal="cat" data-type="food">飼料</a></li>
+                            <li><a href="products.html?animal=cat&type=toy" data-animal="cat" data-type="toy">玩具</a></li>
+                            <li><a href="products.html?animal=cat&type=snack" data-animal="cat" data-type="snack">零食</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+    <li><a href="cart.html">購物車</a></li>
+    <li><a href="contact.html">聯繫我們</a></li>
+
+    <li id="loginItem"><a href="login.html" id="login-btn">登入</a></li>
+
+<li class="user-dropdown" id="userMenu" style="display:none;">
+  <span class="user-trigger">
+    <span id="userAvatar"></span>
+    <span id="userName"></span>
+  </span>
+  <ul class="user-dropdown-menu">
+    <li><a href="#" id="logoutBtn">登出</a></li>
+  </ul>
+</li>
+  <!-- 手機選單（JS 會控制開關） -->
+  <ul class="mobile-menu" id="mobileMenu"></ul>
+</nav>
+</header>
+<!-- 跑馬燈放在 header 外面 -->
+<div class="promo-marquee">
+    <div class="marquee-content">
+        <span>全館滿1300免運，滿1000折100 &nbsp; • &nbsp;</span>
+        <span>全館滿1300免運，滿1000折100 &nbsp; • &nbsp;</span>
+        <span>全館滿1300免運，滿1000折100 &nbsp; • &nbsp;</span>
+    </div>
+</div>
+<main>
+  <section class="hero">
+        <img src="img/01.png" alt="寵物用品商店" class="hero-img">
+        <div class="hero-text">
+            <h2>給你的寵物最好的照顧！</h2>
+            <p>發現各種高品質的寵物用品，讓你的毛孩更開心健康。</p>
+            <a href="products.html" class="shop-now-btn">立即購買</a>
+        </div>
+  </section>
+<section class="brand-advantages">
+    <h2>💎 我們的品牌優勢</h2>
+    <div class="advantages-list">
+        <div class="advantage-card">
+          <img src="img/05.png" alt="高品質">
+          <h3>高品質商品</h3>
+          <p>嚴選原料，讓寵物健康又安心。</p>
+        </div>
+        <div class="advantage-card">
+          <img src="img/05-1.png" alt="快速配送">
+          <h3>快速配送</h3>
+          <p>24 小時內出貨，快速送達您手中。</p>
+        </div>
+        <div class="advantage-card">
+          <img src="img/05-2.png" alt="優質服務">
+          <h3>優質服務</h3>
+          <p>客服專員貼心服務，隨時為您解答疑問。</p>
+        </div>
+        <div class="advantage-card">
+          <img src="img/05-3.jpg" alt="天然健康">
+          <h3>天然健康</h3>
+          <p>無添加化學成分，讓毛孩吃得安心。</p>
+        </div>
+    </div>
+</section>
+<section class="featured-products">
+    <h2>🔥 熱銷商品</h2>
+    <div class="product-list">
+        <div class="product-card" data-animal="dog" data-type="food">
+          <span class="discount-badge">限時 8 折</span>
+          <img src="img/02.jpg" alt="成犬狗糧">
+          <h3>高品質成犬狗糧</h3>
+          <p>
+            <span style="text-decoration: line-through; color:#999;">
+              NT$1500
+            </span>
+            <span style="color:red; font-weight:bold; margin-left:6px;">
+              NT$1200
+            </span>
+          </p>
+        <!-- ⏰ 倒數時間顯示 -->
+            <p class="countdown" data-endtime="2026-01-09T23:59:59"></p>
+            <a href="product-detail.html?product=dog-food-1" class="btn">查看詳情</a>
+    </div>
+          <div class="product-card" data-animal="dog" data-type="food">
+              <img src="img/02-1.jpeg" alt="幼犬狗糧">
+              <h3>高品質幼犬狗糧</h3>
+              <p>$NT800</p>
+              <a href="product-detail.html?product=dog-food-2" class="btn">查看詳情</a>
+          </div>
+          <div class="product-card" data-animal="cat" data-type="toy">
+                <img src="img/02-2.jpg" alt="貓玩具">
+                <h3>貓咪彈球款玩具</h3>
+                <p>$NT150</p>
+                <a href="product-detail.html?product=cat-toy-1" class="btn">查看詳情</a>
+          </div>
+            <div class="product-card" data-animal="dog" data-type="toy">
+                <img src="img/02-4.png" alt="骨頭玩具">
+                <h3>【美國DURAFORCE】經典骨頭-藍綠色</h3>
+                <p>$NT420</p>
+                <a href="product-detail.html?product=dog-toy-2" class="btn">查看詳情</a>
+            </div>
+        </div>
+  </section>
+</main>
+<section class="reviews">
+          <h2>顧客評論</h2>
+    <div class="review-slider">
+          <div class="review-track">
+          <div class="review-card">
+          <p>「這款狗糧真的超好吃，我家狗狗愛不釋口！」</p>
+          <span>⭐ ⭐ ⭐ ⭐ ⭐</span>
+          <p>- 小明 <small>2025/12/01</small></p>
+    </div>
+        <div class="review-card">
+          <p>「貓玩具太可愛了，貓咪每天都玩得不亦樂乎！」</p>
+          <span>⭐ ⭐ ⭐ ⭐ ☆</span>
+          <p>- 小美 <small>2025/12/03</small></p>
+    </div>
+    <div class="review-card">
+        <p>「服務很好，配送也很快！」</p>
+        <span>⭐ ⭐ ⭐ ⭐ ⭐</span>
+        <p>- 阿強 <small>2025/12/05</small></p>
+    </div>
+    <div class="review-card">
+        <p>「收到的商品包裝完整，質感很好，貓咪很喜歡。」</p>
+        <span>⭐ ⭐ ⭐ ⭐ ⭐</span>
+        <p>- 小芳 <small>2025/12/06</small></p>
+    </div>
+    <div class="review-card">
+        <p>「狗狗衣服穿起來很舒服，材質柔軟不刺激。」</p>
+        <span>⭐ ⭐ ⭐ ⭐ ☆</span>
+        <p>- 小志 <small>2025/12/08</small></p>
+    </div>
+    <div class="review-card">
+        <p>「零食種類很多，口味多樣，我家貓狗都喜歡。」</p>
+        <span>⭐ ⭐ ⭐ ⭐ ⭐</span>
+        <p>- 阿華 <small>2025/12/10</small></p>
+    </div>
+    <div class="review-card">
+        <p>「客服態度親切，遇到問題很快就幫我處理。」</p>
+        <span>⭐ ⭐ ⭐ ⭐ ⭐</span>
+        <p>- 小玲 <small>2025/12/12</small></p>
+    </div>
+    <div class="review-card">
+        <p>「玩具質感好，耐用又安全，值得推薦！」</p>
+        <span>⭐ ⭐ ⭐ ⭐ ☆</span>
+        <p>- 阿凱 <small>2025/12/15</small></p>
+    </div>
+      <!-- 最後一個提示更多評論 -->
+    <div class="review-card more-reviews">
+        <p>…還有更多評論</p>
+    </div>
+    </div>
+  </div>
+</section>
+<footer>
+    <p>&copy; 2025 寵物用品商店 | All Rights Reserved</p>
+    <p>設計由賴玟蓁提供</p>
+</footer>
+</body>
+</html>
